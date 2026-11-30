@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Афиша и новости — СПб ГБУК ГСЦБС «Точки зрения»</title>
+  <meta name="description" content="Афиша выставок, лекций, концертов, мастер-классов и встреч, а также свежие новости Санкт-Петербургской государственной библиотеки для слепых и слабовидящих «Точки зрения».">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+  <script>
+    (function(){try{var s=JSON.parse(localStorage.getItem('gscbs_a11y_v1')||'null');if(s&&s.on){var r=document.documentElement;r.setAttribute('data-a11y','on');r.setAttribute('data-a11y-size',s.size||'md');r.setAttribute('data-a11y-scheme',s.scheme||'bw');r.setAttribute('data-a11y-img',s.img||'on');r.setAttribute('data-a11y-spacing',s.spacing||'normal');r.setAttribute('data-a11y-font',s.font||'sans');}}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержанию</a>
+
+  <div class="a11y-toolbar" role="region" aria-label="Настройки версии для слабовидящих">
+    <div class="container a11y-toolbar__inner">
+      <div class="a11y-group" role="group" aria-label="Размер шрифта">
+        <span class="a11y-group__label">Шрифт:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="size" data-a11y-set="md" aria-pressed="true">А</button>
+        <button type="button" class="a11y-btn" data-a11y-key="size" data-a11y-set="lg" aria-pressed="false">А+</button>
+        <button type="button" class="a11y-btn" data-a11y-key="size" data-a11y-set="xl" aria-pressed="false">А++</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Цветовая схема">
+        <span class="a11y-group__label">Цвет:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="bw" aria-pressed="true">Ч/Б</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="wb" aria-pressed="false">Б/Ч</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="blue" aria-pressed="false">Голубая</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="beige" aria-pressed="false">Бежевая</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="green" aria-pressed="false">Зелёная</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Изображения">
+        <span class="a11y-group__label">Изображения:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="img" data-a11y-set="on" aria-pressed="true">Вкл</button>
+        <button type="button" class="a11y-btn" data-a11y-key="img" data-a11y-set="gray" aria-pressed="false">Ч/Б</button>
+        <button type="button" class="a11y-btn" data-a11y-key="img" data-a11y-set="off" aria-pressed="false">Выкл</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Интервал">
+        <span class="a11y-group__label">Интервал:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="spacing" data-a11y-set="normal" aria-pressed="true">1×</button>
+        <button type="button" class="a11y-btn" data-a11y-key="spacing" data-a11y-set="wide" aria-pressed="false">1.5×</button>
+        <button type="button" class="a11y-btn" data-a11y-key="spacing" data-a11y-set="xwide" aria-pressed="false">2×</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Гарнитура">
+        <span class="a11y-group__label">Гарнитура:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="font" data-a11y-set="sans" aria-pressed="true">Без засечек</button>
+        <button type="button" class="a11y-btn" data-a11y-key="font" data-a11y-set="serif" aria-pressed="false">С засечками</button>
+      </div>
+      <button type="button" class="a11y-btn a11y-btn--reset" data-a11y-reset>Обычная версия сайта</button>
+    </div>
+  </div>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__info">
+        <span class="topbar__item">Санкт-Петербург, ул. Стрельнинская, д. 11</span>
+        <span class="topbar__item tabular" id="today-hours">Пн–Пт 11:00–20:00, Сб 11:00–19:00</span>
+        <span class="topbar__item tabular"><a href="tel:+78124175211" class="topbar__link">(812) 417-52-11</a></span>
+      </div>
+      <div class="topbar__actions">
+        <button type="button" class="a11y-toggle" data-a11y-toggle aria-pressed="false">
+          <svg width="18" height="14" viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M1.5 8C4.2 3.2 7.8 1.5 12 1.5s7.8 1.7 10.5 6.5c-2.7 4.8-6.3 6.5-10.5 6.5S4.2 12.8 1.5 8Z"/>
+            <circle cx="12" cy="8" r="3.2"/>
+          </svg>
+          <span data-a11y-toggle-label>Версия для слабовидящих</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="Точки зрения — ГСЦБС, на главную">
+        <img src="assets/img/logo-compact.png" alt="Точки зрения — ГСЦБС" width="1244" height="451" class="brand__logo">
+        <span class="brand__caption"><strong>Государственная библиотека</strong>для слепых и слабовидящих</span>
+        <span class="brand__text-fallback">Точки зрения · ГСЦБС</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html" class="main-nav__link">Главная</a>
+        <a href="about.html" class="main-nav__link">О библиотеке</a>
+        <a href="events.html" class="main-nav__link" aria-current="page">Афиша и новости</a>
+        <a href="readers.html" class="main-nav__link">Читателям</a>
+        <a href="accessible.html" class="main-nav__link">Доступная среда</a>
+        <a href="contacts.html" class="main-nav__link">Контакты</a>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="20" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="1" y1="2" x2="19" y2="2"/><line x1="1" y1="8" x2="19" y2="8"/><line x1="1" y1="14" x2="19" y2="14"/>
+        </svg>
+        Меню
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="container">
+        <nav class="mobile-drawer__nav" aria-label="Мобильная навигация">
+          <a href="index.html">Главная</a>
+          <a href="about.html">О библиотеке</a>
+          <a href="events.html" aria-current="page">Афиша и новости</a>
+          <a href="readers.html">Читателям</a>
+          <a href="accessible.html">Доступная среда</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-head">
+      <div class="container">
+        <nav aria-label="Навигационная цепочка">
+          <ol class="breadcrumbs">
+            <li><a href="index.html">Главная</a></li>
+            <li aria-current="page">Афиша и новости</li>
+          </ol>
+        </nav>
+        <h1>Афиша событий и новости</h1>
+        <p class="page-head__lead">
+          Выставки, концерты, лекции, мастер-классы и творческие встречи в библиотеке на ул. Стрельнинской, д. 11. Большинство мероприятий проводятся бесплатно. Справки по телефону отдела культурно-выставочной деятельности: <a href="tel:+78124175242" class="phone-link">(812) 417-52-42</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Афиша с фильтрацией по направлениям брендбука -->
+    <section class="section" aria-labelledby="calendar-heading">
+      <div class="container">
+        <h2 id="calendar-heading">Афиша на ноябрь – декабрь 2026 года</h2>
+
+        <div class="filter-bar">
+          <div class="filter-tabs" role="group" aria-label="Фильтр по направлениям">
+            <button type="button" class="filter-btn" data-event-filter="all" aria-pressed="true">Все направления</button>
+            <button type="button" class="filter-btn" data-event-filter="exhibition" aria-pressed="false"><span class="cat-dot cat-dot--exhibition" aria-hidden="true"></span>Выставки</button>
+            <button type="button" class="filter-btn" data-event-filter="lecture" aria-pressed="false"><span class="cat-dot cat-dot--lecture" aria-hidden="true"></span>Лекции</button>
+            <button type="button" class="filter-btn" data-event-filter="concert" aria-pressed="false"><span class="cat-dot cat-dot--concert" aria-hidden="true"></span>Концерты</button>
+            <button type="button" class="filter-btn" data-event-filter="workshop" aria-pressed="false"><span class="cat-dot cat-dot--workshop" aria-hidden="true"></span>Мастер-классы</button>
+            <button type="button" class="filter-btn" data-event-filter="interactive" aria-pressed="false"><span class="cat-dot cat-dot--interactive" aria-hidden="true"></span>Интерактивные занятия</button>
+            <button type="button" class="filter-btn" data-event-filter="meeting" aria-pressed="false"><span class="cat-dot cat-dot--meeting" aria-hidden="true"></span>Встречи</button>
+          </div>
+          <div class="filter-search">
+            <label for="event-search" class="sr-only">Поиск по названию события</label>
+            <input type="search" id="event-search" placeholder="Поиск события...">
+          </div>
+        </div>
+
+        <p class="filter-status" id="events-status" aria-live="polite">Показано мероприятий: 14</p>
+
+        <div class="cards-grid" id="events-grid">
+          <article class="event-card" data-event-card data-category="meeting" data-cat-label="Встречи" data-age="16+" data-date="30 ноября 2026 г., 18:00–20:00" data-title="Презентация книги Юлии Измайловой «Стратег и Я»" data-place="ул. Стрельнинская, д. 11, конференц-зал" data-full-desc="Открытая встреча-практикум с Юлией Измайловой и знакомство с будущей книгой. Вход свободный.">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_01.jpg" alt="Юлия Измайлова — презентация книги «Стратег и Я»" width="940" height="470" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--meeting" aria-hidden="true"></span>Встреча</span>
+                <span class="age-mark">16+</span>
+              </div>
+              <div class="event-card__time">30 ноября, 18:00–20:00</div>
+              <h3 class="event-card__title">Презентация книги Юлии Измайловой «Стратег и Я»</h3>
+              <p class="event-card__desc">Открытая встреча-практикум с автором и знакомство с будущей книгой.</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Вход свободный</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="exhibition" data-cat-label="Выставки" data-age="12+" data-date="1–19 декабря 2026 г., 10:00–19:00" data-title="Свет внутри: картины за гранью видимого" data-place="ул. Стрельнинская, д. 11, выставочный зал" data-full-desc="Выставка художественных работ к 50-летию студии незрячих и слабовидящих художников «Вижу руками» в рамках Международного фестиваля «Эстафета доброты–2026».">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_03.jpg" alt="Керамическая работа участников студии незрячих и слабовидящих художников «Вижу руками»" width="940" height="470" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--exhibition" aria-hidden="true"></span>Выставка</span>
+                <span class="age-mark">12+</span>
+              </div>
+              <div class="event-card__time">1–19 декабря, 10:00–19:00</div>
+              <h3 class="event-card__title">Свет внутри: картины за гранью видимого</h3>
+              <p class="event-card__desc">Выставка к 50-летию студии незрячих и слабовидящих художников «Вижу руками» («Эстафета доброты»).</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Вход свободный</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="exhibition" data-cat-label="Выставки" data-age="12+" data-date="1–24 декабря 2026 г., 10:00–20:00" data-title="Многоликий Петербург. Народы города сквозь время" data-place="ул. Стрельнинская, д. 11, выставочный зал" data-full-desc="Выставка детского творчества к Году единства народов России в рамках Международного фестиваля «Эстафета доброты–2026».">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_02.jpg" alt="Детский рисунок с набережной Санкт-Петербурга" width="940" height="470" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--exhibition" aria-hidden="true"></span>Выставка</span>
+                <span class="age-mark">12+</span>
+              </div>
+              <div class="event-card__time">1–24 декабря, 10:00–20:00</div>
+              <h3 class="event-card__title">Многоликий Петербург. Народы города сквозь время</h3>
+              <p class="event-card__desc">Выставка детского творчества к Году единства народов России в рамках фестиваля «Эстафета доброты».</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Вход свободный</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="lecture" data-cat-label="Лекции" data-age="12+" data-date="2 декабря 2026 г., 16:00–17:30" data-title="Роман Ф. М. Достоевского «Идиот»: в поисках положительно прекрасного человека" data-place="ул. Стрельнинская, д. 11, конференц-зал" data-full-desc="Лекция кандидата филологических наук Е. Н. Петуховой к 205-летию со дня рождения Ф. М. Достоевского.">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_05.jpg" alt="Книга Ф. М. Достоевского «Идиот» на книжной полке библиотеки" width="940" height="470" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--lecture" aria-hidden="true"></span>Лекция</span>
+                <span class="age-mark">12+</span>
+              </div>
+              <div class="event-card__time">2 декабря, 16:00–17:30</div>
+              <h3 class="event-card__title">Роман Ф. М. Достоевского «Идиот»: в поисках положительно прекрасного человека</h3>
+              <p class="event-card__desc">Лекция канд. филол. наук Е. Н. Петуховой к 205-летию со дня рождения писателя.</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Вход свободный</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="concert" data-cat-label="Концерты" data-age="12+" data-date="2 декабря 2026 г., 17:00–18:30" data-title="Легенды итальянской эстрады" data-place="ул. Стрельнинская, д. 11, концертный зал" data-full-desc="Творческий вечер итальянского музыканта Карло Визинтини в рамках Международного фестиваля «Эстафета доброты–2026».">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_06.jpg" alt="Портрет музыканта Карло Визинтини" width="940" height="470" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--concert" aria-hidden="true"></span>Концерт</span>
+                <span class="age-mark">12+</span>
+              </div>
+              <div class="event-card__time">2 декабря, 17:00–18:30</div>
+              <h3 class="event-card__title">Легенды итальянской эстрады</h3>
+              <p class="event-card__desc">Творческий вечер итальянского музыканта Карло Визинтини («Эстафета доброты»).</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Вход свободный</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="workshop" data-cat-label="Мастер-классы" data-age="6+" data-date="4 декабря 2026 г., 18:00–19:00" data-title="Сейчас — спектакль «Время» и мастер-класс по жестовому языку" data-place="ул. Стрельнинская, д. 11, концертный зал" data-full-desc="Показ отрывков музыкального спектакля «Время» и мастер-класс по русскому жестовому языку от актёров Санкт-Петербургского театра глухих в рамках Международного фестиваля «Эстафета доброты–2026».">
+            <div class="event-card__media event-card__media--contain">
+              <img src="assets/img/gbs_09.jpg" alt="Символ русского жестового языка — мастер-класс Санкт-Петербургского театра глухих" width="940" height="470" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--workshop" aria-hidden="true"></span>Мастер-класс</span>
+                <span class="age-mark">6+</span>
+              </div>
+              <div class="event-card__time">4 декабря, 18:00–19:00</div>
+              <h3 class="event-card__title">Сейчас: отрывки спектакля и мастер-класс по РЖЯ</h3>
+              <p class="event-card__desc">Санкт-Петербургский театр глухих: показ отрывков спектакля «Время» и занятие по русскому жестовому языку.</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Вход свободный</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Текстовые афишные карточки (без искусственных иллюстраций) -->
+          <article class="event-card" data-event-card data-category="concert" data-cat-label="Концерты" data-age="12+" data-date="1 декабря 2026 г., 18:00–19:30" data-title="Грёзы любви, сонеты Петрарки, этюды, рапсодии, жизнь!" data-place="ул. Стрельнинская, д. 11, концертный зал" data-full-desc="Музыкальный вечер, посвящённый 215-летию со дня рождения Ференца Листа. Прозвучат фортепианные произведения композитора.">
+            <div class="event-card__date-banner">
+              <span class="event-card__date-big">1 декабря</span>
+              <span class="age-mark">12+</span>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--concert" aria-hidden="true"></span>Концерт</span>
+                <span class="tabular">18:00–19:30</span>
+              </div>
+              <h3 class="event-card__title">Грёзы любви, сонеты Петрарки, этюды, рапсодии, жизнь!</h3>
+              <p class="event-card__desc">Музыкальный вечер, посвящённый 215-летию со дня рождения Ференца Листа.</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Концертный зал</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="lecture" data-cat-label="Лекции" data-age="16+" data-date="3 декабря 2026 г., 13:00–14:30" data-title="Музыкальные лики великой истории" data-place="ул. Стрельнинская, д. 11, конференц-зал" data-full-desc="Лекция О. В. Калинки об истории музыки от Отечественной войны 1812 года до Великой Отечественной войны 1941–1945 гг. в рамках Международного фестиваля «Эстафета доброты–2026».">
+            <div class="event-card__date-banner">
+              <span class="event-card__date-big">3 декабря</span>
+              <span class="age-mark">16+</span>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--lecture" aria-hidden="true"></span>Лекция</span>
+                <span class="tabular">13:00–14:30</span>
+              </div>
+              <h3 class="event-card__title">Музыкальные лики великой истории</h3>
+              <p class="event-card__desc">Лекция О. В. Калинки об истории музыки от 1812 до 1941–1945 гг. («Эстафета доброты»).</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Конференц-зал</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="concert" data-cat-label="Концерты" data-age="12+" data-date="3 декабря 2026 г., 18:00–19:35" data-title="Сердечные струны" data-place="ул. Стрельнинская, д. 11, концертный зал" data-full-desc="Концерт незрячего певца Олега Крикуна в рамках Международного фестиваля «Эстафета доброты–2026». Вход свободный.">
+            <div class="event-card__date-banner">
+              <span class="event-card__date-big">3 декабря</span>
+              <span class="age-mark">12+</span>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--concert" aria-hidden="true"></span>Концерт</span>
+                <span class="tabular">18:00–19:35</span>
+              </div>
+              <h3 class="event-card__title">Сердечные струны</h3>
+              <p class="event-card__desc">Концерт незрячего певца Олега Крикуна в рамках фестиваля «Эстафета доброты».</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Концертный зал</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="interactive" data-cat-label="Интерактивные занятия" data-age="16+" data-date="5 декабря 2026 г., 15:00–17:00" data-title="Разговорный английский. Тема: Волонтерство" data-place="ул. Стрельнинская, д. 11" data-full-desc="Интерактивное занятие клуба разговорного английского языка с Екатериной Мосеевой. Тема встречи — волонтёрство.">
+            <div class="event-card__date-banner">
+              <span class="event-card__date-big">5 декабря</span>
+              <span class="age-mark">16+</span>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--interactive" aria-hidden="true"></span>Интерактивное занятие</span>
+                <span class="tabular">15:00–17:00</span>
+              </div>
+              <h3 class="event-card__title">Разговорный английский. Тема: Волонтерство</h3>
+              <p class="event-card__desc">Практическая встреча клуба английского языка с Екатериной Мосеевой.</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Вход свободный</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="lecture" data-cat-label="Лекции" data-age="16+" data-date="8 декабря 2026 г., 16:00–18:00" data-title="Н. А. Некрасов: Поэт, прозаик, публицист" data-place="ул. Стрельнинская, д. 11, конференц-зал" data-full-desc="Литературная лекция, посвящённая творческому и издательскому наследию Николая Алексеевича Некрасова.">
+            <div class="event-card__date-banner">
+              <span class="event-card__date-big">8 декабря</span>
+              <span class="age-mark">16+</span>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--lecture" aria-hidden="true"></span>Лекция</span>
+                <span class="tabular">16:00–18:00</span>
+              </div>
+              <h3 class="event-card__title">Н. А. Некрасов: Поэт, прозаик, публицист</h3>
+              <p class="event-card__desc">Литературная лекция о жизни, поэзии и журнальной деятельности Н. А. Некрасова.</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Конференц-зал</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="lecture" data-cat-label="Лекции" data-age="16+" data-date="9 декабря 2026 г., 14:00–15:30" data-title="Система государственных орденов Российской империи" data-place="ул. Стрельнинская, д. 11, конференц-зал" data-full-desc="Историческая лекция, посвящённая наградам, орденским статутам и традициям Российской империи.">
+            <div class="event-card__date-banner">
+              <span class="event-card__date-big">9 декабря</span>
+              <span class="age-mark">16+</span>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--lecture" aria-hidden="true"></span>Лекция</span>
+                <span class="tabular">14:00–15:30</span>
+              </div>
+              <h3 class="event-card__title">Система государственных орденов Российской империи</h3>
+              <p class="event-card__desc">Историческая лекция о наградной системе и орденах XVIII–XIX веков.</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Конференц-зал</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="concert" data-cat-label="Концерты" data-age="12+" data-date="10 декабря 2026 г., 18:00–19:30" data-title="Вечер музыки для скрипки, альта и фортепиано" data-place="ул. Стрельнинская, д. 11, концертный зал" data-full-desc="Камерный концерт классической музыки для скрипки, альта и фортепиано в историческом зале библиотеки.">
+            <div class="event-card__date-banner">
+              <span class="event-card__date-big">10 декабря</span>
+              <span class="age-mark">12+</span>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--concert" aria-hidden="true"></span>Концерт</span>
+                <span class="tabular">18:00–19:30</span>
+              </div>
+              <h3 class="event-card__title">Вечер музыки для скрипки, альта и фортепиано</h3>
+              <p class="event-card__desc">Камерный концерт инструментальной классики в историческом зале библиотеки.</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Концертный зал</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="lecture" data-cat-label="Лекции" data-age="12+" data-date="11 декабря 2026 г., 16:00–17:30" data-title="Писатель, поэт, историк, издатель — Николай Михайлович Карамзин" data-place="ул. Стрельнинская, д. 11, конференц-зал" data-full-desc="Лекция о литературном и историческом наследии Н. М. Карамзина.">
+            <div class="event-card__date-banner">
+              <span class="event-card__date-big">11 декабря</span>
+              <span class="age-mark">12+</span>
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--lecture" aria-hidden="true"></span>Лекция</span>
+                <span class="tabular">16:00–17:30</span>
+              </div>
+              <h3 class="event-card__title">Писатель, поэт, историк, издатель — Н. М. Карамзин</h3>
+              <p class="event-card__desc">Лекция о роли Н. М. Карамзина в русской литературе и историографии.</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Конференц-зал</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Новости -->
+    <section class="section section--alt" id="news" aria-labelledby="news-list-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="news-list-heading">Новости библиотеки</h2>
+          <a href="https://vk.com/gbsspb" target="_blank" rel="noopener" class="section-header__more">Лента новостей ВКонтакте →</a>
+        </div>
+
+        <div class="cards-grid cards-grid--two">
+          <article class="event-card">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_13.jpg" alt="Керамическая скульптура в мастерской перед выставкой «Свет внутри»" width="530" height="370" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__time">24 ноября 2026 г.</div>
+              <h3 class="event-card__title">1 декабря — открытие выставки незрячих художников «Свет внутри: картины за гранью видимого»</h3>
+              <p class="event-card__desc">Юбилейная экспозиция приурочена к 50-летию студии «Вижу руками» и представит живописные, графические и керамические работы участников.</p>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__media event-card__media--contain">
+              <img src="assets/img/gbs_14.jpg" alt="Официальная графика фестиваля «Эстафета доброты–2026»" width="530" height="370" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__time">23 ноября 2026 г.</div>
+              <h3 class="event-card__title">С 1 по 7 декабря — события библиотеки в рамках фестиваля «Эстафета доброты–2026»</h3>
+              <p class="event-card__desc">Международный фестиваль объединяет концерты, выставки, инклюзивные мастер-классы и открытые лекции на площадках библиотеки.</p>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_15.jpg" alt="Сотрудники библиотеки и мастера с новыми книгами альтернативной коммуникации" width="530" height="370" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__time">6 ноября 2026 г.</div>
+              <h3 class="event-card__title">Фонды ГСЦБС пополнились уникальными книгами с альтернативной коммуникацией от особенных мастеров</h3>
+              <p class="event-card__desc">Новые тактильные и иллюстрированные пособия («Колосок», «Потешки», «Телефон», «Три поросёнка») доступны читателям детского отдела.</p>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_16.jpg" alt="Сувенирная печать Библиотеки «Точки зрения» со шрифтом Брайля в историческом зале" width="530" height="370" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__time">2 октября 2026 г.</div>
+              <h3 class="event-card__title">В библиотеке теперь можно поставить «культурную» печать</h3>
+              <p class="event-card__desc">Гости библиотеки на Стрельнинской, 11 могут поставить на память оттиск фирменной сувенирной печати «Точек зрения» с элементами рельефно-точечного шрифта.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Модальное окно события -->
+    <dialog class="event-dialog" id="event-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-head">
+        <h2 id="dialog-title">Событие</h2>
+        <button type="button" class="dialog-close" data-dialog-close aria-label="Закрыть окно">×</button>
+      </div>
+      <div class="dialog-body">
+        <div class="dialog-meta">
+          <div><strong>Дата и время:</strong><br><span id="dialog-date" class="tabular"></span></div>
+          <div><strong>Направление и возраст:</strong><br><span id="dialog-cat"></span> · <span id="dialog-age"></span></div>
+          <div style="grid-column: 1 / -1;"><strong>Место проведения:</strong><br><span id="dialog-place"></span></div>
+        </div>
+        <p id="dialog-desc"></p>
+        <p style="font-size:0.9rem;color:var(--text-muted);margin-top:12px;">
+          Справки по телефону отдела культурно-выставочной деятельности: <a href="tel:+78124175242" class="phone-link">(812) 417-52-42</a>.
+        </p>
+        <div style="margin-top:16px;">
+          <a href="contacts.html#map" class="btn btn--primary btn--sm">Схема проезда и тифломаршруты</a>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <aside class="civic-bar" aria-label="Платформа обратной связи Госуслуги">
+    <div class="container civic-bar__inner">
+      <div>
+        <div class="civic-bar__title">Решаем вместе · Платформа обратной связи</div>
+        <p class="civic-bar__text">Сложности с получением «Пушкинской карты» или приобретением билетов? Напишите обращение через портал Госуслуг.</p>
+      </div>
+      <a href="https://pos.gosuslugi.ru/form/?opaId=236569" target="_blank" rel="noopener" class="btn btn--accent">Написать обращение</a>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-name">СПб ГБУК ГСЦБС «Точки зрения»</div>
+          <p class="footer-muted">
+            Санкт-Петербургское государственное бюджетное учреждение культуры «Государственная специальная центральная библиотека для слепых и слабовидящих».
+          </p>
+          <p class="footer-muted tabular" style="margin-top:10px;">
+            197198, Санкт-Петербург, ул. Стрельнинская, д. 11<br>
+            Тел.: <a href="tel:+78124175211">(812) 417-52-11</a> · <a href="mailto:office@gscbs.ru">office@gscbs.ru</a>
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Разделы сайта</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О библиотеке</a></li>
+            <li><a href="events.html">Афиша и новости</a></li>
+            <li><a href="readers.html">Читателям и услуги</a></li>
+            <li><a href="accessible.html">Доступная среда</a></li>
+            <li><a href="contacts.html">Контакты и реквизиты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Библиотека в сети</h3>
+          <ul class="footer-list">
+            <li><a href="https://vk.com/gbsspb" target="_blank" rel="noopener">ВКонтакте</a></li>
+            <li><a href="https://vkvideo.ru/@gbsspb" target="_blank" rel="noopener">ВК Видео</a></li>
+            <li><a href="https://max.ru/channel_gbsspb" target="_blank" rel="noopener">Канал в мессенджере MAX</a></li>
+          </ul>
+          <h3 style="margin-top:20px;">Информация</h3>
+          <ul class="footer-list">
+            <li><a href="https://www.gbs.spb.ru/ru/pages/o_nas/protivodeistvie_korruptsii/" target="_blank" rel="noopener">Противодействие коррупции</a></li>
+            <li><a href="https://www.gov.spb.ru/gov/protivodejstvie-korrupcii/obratnaya-svyaz-dlya-soobshenij-o-faktah-korrupcii/" target="_blank" rel="noopener">Сообщить о фактах коррупции</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Партнёры</h3>
+          <ul class="footer-list">
+            <li><a href="https://arbicon.ru/" target="_blank" rel="noopener">Арбикон</a></li>
+            <li><a href="https://spblib.ru/" target="_blank" rel="noopener">КСОБ Санкт-Петербурга</a></li>
+            <li><a href="https://www.nilc.ru/" target="_blank" rel="noopener">Центр ЛИБНЕТ</a></li>
+            <li><a href="https://www.culture.ru/" target="_blank" rel="noopener">Культура.РФ</a></li>
+            <li><a href="https://spbcult.ru/" target="_blank" rel="noopener">Культура Петербурга</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© СПб ГБУК ГСЦБС, 2012–2026 гг.</span>
+        <span>Официальные каналы связи: ВКонтакте, ВК Видео, MAX · <a href="contacts.html#requisites">Реквизиты организации</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
