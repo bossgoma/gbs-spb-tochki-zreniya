@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>СПб ГБУК ГСЦБС «Точки зрения» — Государственная библиотека для слепых и слабовидящих</title>
+  <meta name="description" content="Санкт-Петербургская государственная специальная центральная библиотека для слепых и слабовидящих «Точки зрения». Электронный каталог, афиша событий, услуги читателям, доступная среда и контакты. Ул. Стрельнинская, д. 11.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="СПб ГБУК ГСЦБС «Точки зрения» — Библиотека для слепых и слабовидящих">
+  <meta property="og:description" content="Открытая информационная и культурная среда на Петроградской стороне. Основана в 1927 году.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+  <script>
+    (function(){try{var s=JSON.parse(localStorage.getItem('gscbs_a11y_v1')||'null');if(s&&s.on){var r=document.documentElement;r.setAttribute('data-a11y','on');r.setAttribute('data-a11y-size',s.size||'md');r.setAttribute('data-a11y-scheme',s.scheme||'bw');r.setAttribute('data-a11y-img',s.img||'on');r.setAttribute('data-a11y-spacing',s.spacing||'normal');r.setAttribute('data-a11y-font',s.font||'sans');}}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержанию</a>
+
+  <!-- Панель для слабовидящих (ГОСТ Р 52872-2019) -->
+  <div class="a11y-toolbar" role="region" aria-label="Настройки версии для слабовидящих">
+    <div class="container a11y-toolbar__inner">
+      <div class="a11y-group" role="group" aria-label="Размер шрифта">
+        <span class="a11y-group__label">Шрифт:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="size" data-a11y-set="md" aria-pressed="true">А</button>
+        <button type="button" class="a11y-btn" data-a11y-key="size" data-a11y-set="lg" aria-pressed="false">А+</button>
+        <button type="button" class="a11y-btn" data-a11y-key="size" data-a11y-set="xl" aria-pressed="false">А++</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Цветовая схема">
+        <span class="a11y-group__label">Цвет:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="bw" aria-pressed="true" title="Чёрным по белому">Ч/Б</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="wb" aria-pressed="false" title="Белым по чёрному">Б/Ч</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="blue" aria-pressed="false" title="Тёмно-синим по голубому">Голубая</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="beige" aria-pressed="false" title="Коричневым по бежевому">Бежевая</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="green" aria-pressed="false" title="Зелёным по тёмно-коричневому">Зелёная</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Изображения">
+        <span class="a11y-group__label">Изображения:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="img" data-a11y-set="on" aria-pressed="true">Вкл</button>
+        <button type="button" class="a11y-btn" data-a11y-key="img" data-a11y-set="gray" aria-pressed="false">Ч/Б</button>
+        <button type="button" class="a11y-btn" data-a11y-key="img" data-a11y-set="off" aria-pressed="false">Выкл</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Интервал">
+        <span class="a11y-group__label">Интервал:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="spacing" data-a11y-set="normal" aria-pressed="true">1×</button>
+        <button type="button" class="a11y-btn" data-a11y-key="spacing" data-a11y-set="wide" aria-pressed="false">1.5×</button>
+        <button type="button" class="a11y-btn" data-a11y-key="spacing" data-a11y-set="xwide" aria-pressed="false">2×</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Гарнитура">
+        <span class="a11y-group__label">Гарнитура:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="font" data-a11y-set="sans" aria-pressed="true">Без засечек</button>
+        <button type="button" class="a11y-btn" data-a11y-key="font" data-a11y-set="serif" aria-pressed="false">С засечками</button>
+      </div>
+      <button type="button" class="a11y-btn a11y-btn--reset" data-a11y-reset>Обычная версия сайта</button>
+    </div>
+  </div>
+
+  <!-- Верхняя служебная строка -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__info">
+        <span class="topbar__item">Санкт-Петербург, ул. Стрельнинская, д. 11</span>
+        <span class="topbar__item tabular" id="today-hours">Пн–Пт 11:00–20:00, Сб 11:00–19:00</span>
+        <span class="topbar__item tabular"><a href="tel:+78124175211" class="topbar__link">(812) 417-52-11</a></span>
+      </div>
+      <div class="topbar__actions">
+        <button type="button" class="a11y-toggle" data-a11y-toggle aria-pressed="false">
+          <svg width="18" height="14" viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M1.5 8C4.2 3.2 7.8 1.5 12 1.5s7.8 1.7 10.5 6.5c-2.7 4.8-6.3 6.5-10.5 6.5S4.2 12.8 1.5 8Z"/>
+            <circle cx="12" cy="8" r="3.2"/>
+          </svg>
+          <span data-a11y-toggle-label>Версия для слабовидящих</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Шапка -->
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="Точки зрения — Государственная специальная центральная библиотека для слепых и слабовидящих, на главную">
+        <img src="assets/img/logo-compact.png" alt="Точки зрения — ГСЦБС" width="1244" height="451" class="brand__logo">
+        <span class="brand__caption"><strong>Государственная библиотека</strong>для слепых и слабовидящих</span>
+        <span class="brand__text-fallback">Точки зрения · ГСЦБС</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html" class="main-nav__link" aria-current="page">Главная</a>
+        <a href="about.html" class="main-nav__link">О библиотеке</a>
+        <a href="events.html" class="main-nav__link">Афиша и новости</a>
+        <a href="readers.html" class="main-nav__link">Читателям</a>
+        <a href="accessible.html" class="main-nav__link">Доступная среда</a>
+        <a href="contacts.html" class="main-nav__link">Контакты</a>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="20" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="1" y1="2" x2="19" y2="2"/><line x1="1" y1="8" x2="19" y2="8"/><line x1="1" y1="14" x2="19" y2="14"/>
+        </svg>
+        Меню
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="container">
+        <nav class="mobile-drawer__nav" aria-label="Мобильная навигация">
+          <a href="index.html" aria-current="page">Главная</a>
+          <a href="about.html">О библиотеке</a>
+          <a href="events.html">Афиша и новости</a>
+          <a href="readers.html">Читателям</a>
+          <a href="accessible.html">Доступная среда</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+        <div class="mobile-drawer__meta tabular">
+          <div>ул. Стрельнинская, д. 11 · ст. м. «Чкаловская»</div>
+          <div>Справки: <a href="tel:+78124173322">(812) 417-33-22</a>, <a href="tel:+78124174398">(812) 417-43-98</a></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Главный блок (без автозапуска видео, спокойная подача) -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="hero__kicker">
+            <span class="hero__kicker-bar" aria-hidden="true"></span>
+            <span>СПб ГБУК ГСЦБС · Основана 7 января 1927 года</span>
+          </div>
+          <h1 class="hero__title">Государственная библиотека для слепых и слабовидящих</h1>
+          <p class="hero__desc">
+            Открытая информационная, культурная и образовательная среда на Петроградской стороне.
+            Фонд более 600 тысяч изданий во всех доступных форматах — от книг шрифтом Брайля и аудиобиблиотеки до 3D-макетов памятников Петербурга.
+          </p>
+
+          <div class="catalog-box">
+            <form action="https://www.gbs.spb.ru/ru/search/" method="get" target="_blank" rel="noopener" role="search" aria-label="Поиск по электронному каталогу библиотеки">
+              <label for="catalog-query" class="catalog-box__label">Поиск книг и статей в электронном каталоге</label>
+              <div class="catalog-form">
+                <input type="search" id="catalog-query" name="q" class="catalog-form__input" placeholder="Автор, название книги или тема...">
+                <button type="submit" class="btn btn--primary">Найти</button>
+              </div>
+            </form>
+            <div class="catalog-links">
+              <a href="https://www.gbs.spb.ru/ru/search/" target="_blank" rel="noopener">Электронный каталог</a>
+              <a href="https://www.gbs.spb.ru/ru/search/?attr=system_source_s&amp;value=audio" target="_blank" rel="noopener">Аудиобиблиотека</a>
+              <a href="https://www.gbs.spb.ru/ru/search/?attr=system_source_s&amp;value=corr_pedagogy" target="_blank" rel="noopener">Коррекционная педагогика</a>
+              <a href="https://www.gbs.spb.ru/ru/search/?attr=system_source_s&amp;value=elib" target="_blank" rel="noopener">Подписные БД</a>
+            </div>
+          </div>
+
+          <div class="hero__actions">
+            <a href="readers.html" class="btn btn--accent">Как стать читателем</a>
+            <a href="contacts.html" class="btn btn--secondary">Контакты и схема проезда</a>
+          </div>
+        </div>
+
+        <figure class="hero__figure">
+          <img src="assets/img/gallery-01.jpg" alt="Главный вход в здание Санкт-Петербургской государственной специальной центральной библиотеки для слепых и слабовидящих на улице Стрельнинской, дом 11" width="1920" height="1080" fetchpriority="high">
+          <figcaption class="hero__caption">
+            <span>Главное здание: ул. Стрельнинская, д. 11</span>
+            <span>ст. м. «Чкаловская» (6 мин пешком)</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Основные разделы для посетителей -->
+    <section class="section section--tight" aria-labelledby="quick-heading">
+      <div class="container">
+        <h2 id="quick-heading" class="sr-only">Основные направления и сервисы</h2>
+        <div class="quick-grid">
+          <a href="readers.html#join" class="quick-card">
+            <div>
+              <div class="quick-card__title">Стать читателем</div>
+              <p class="quick-card__text">Оформление Единого читательского билета, доступ к залам, аудиобиблиотеке и надомному абонементу.</p>
+            </div>
+            <span class="quick-card__more">Порядок записи →</span>
+          </a>
+          <a href="accessible.html" class="quick-card">
+            <div>
+              <div class="quick-card__title">Доступная среда</div>
+              <p class="quick-card__text">Система «Говорящий город», тактильная мнемосхема, тифломаршруты, пандусы и помощь сопровождения.</p>
+            </div>
+            <span class="quick-card__more">Условия посещения →</span>
+          </a>
+          <a href="readers.html#tiflo" class="quick-card">
+            <div>
+              <div class="quick-card__title">Тифлотехника и ПО</div>
+              <p class="quick-card__text">Брайлевские дисплеи и принтеры, читающие машины, видеоувеличители и бесплатные консультации.</p>
+            </div>
+            <span class="quick-card__more">Оборудование и помощь →</span>
+          </a>
+          <a href="contacts.html#departments" class="quick-card">
+            <div>
+              <div class="quick-card__title">Отделы и режим работы</div>
+              <p class="quick-card__text">Телефоны всех 15 подразделений, адреса на Петроградской стороне, надомный абонемент и форма вопроса библиографу.</p>
+            </div>
+            <span class="quick-card__more">Перейти к контактам →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ближайшие события -->
+    <section class="section section--alt" aria-labelledby="afisha-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="afisha-heading">Ближайшие события</h2>
+          <a href="events.html" class="section-header__more">Вся афиша (14 событий) →</a>
+        </div>
+
+        <div class="cards-grid">
+          <article class="event-card" data-event-card data-category="meeting" data-cat-label="Встречи" data-age="16+" data-date="30 ноября 2026 г., 18:00–20:00" data-title="Презентация книги Юлии Измайловой «Стратег и Я»" data-place="ул. Стрельнинская, д. 11, конференц-зал" data-full-desc="Открытая встреча-практикум с Юлией Измайловой и знакомство с будущей книгой. Вход свободный. Справки по телефону отдела культурно-выставочной деятельности: (812) 417-52-42.">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_01.jpg" alt="Юлия Измайлова на презентации книги «Стратег и Я»" width="940" height="470" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--meeting" aria-hidden="true"></span>Встреча</span>
+                <span class="age-mark">16+</span>
+              </div>
+              <div class="event-card__time">30 ноября 2026 г., 18:00</div>
+              <h3 class="event-card__title">Презентация книги Юлии Измайловой «Стратег и Я»</h3>
+              <p class="event-card__desc">Открытая встреча-практикум с автором и знакомство с будущей книгой.</p>
+              <div class="event-card__footer">
+                <span class="footer-muted" style="color:var(--text-muted)">Вход свободный</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="exhibition" data-cat-label="Выставки" data-age="12+" data-date="1–19 декабря 2026 г., 10:00–19:00" data-title="Свет внутри: картины за гранью видимого" data-place="ул. Стрельнинская, д. 11, выставочный зал" data-full-desc="Выставка художественных работ к 50-летию студии незрячих и слабовидящих художников «Вижу руками» в рамках Международного фестиваля «Эстафета доброты–2026». Вход свободный.">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_03.jpg" alt="Керамическая работа участников студии незрячих и слабовидящих художников «Вижу руками»" width="940" height="470" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--exhibition" aria-hidden="true"></span>Выставка</span>
+                <span class="age-mark">12+</span>
+              </div>
+              <div class="event-card__time">1–19 декабря 2026 г., с 10:00</div>
+              <h3 class="event-card__title">Свет внутри: картины за гранью видимого</h3>
+              <p class="event-card__desc">Выставка к 50-летию студии незрячих и слабовидящих художников «Вижу руками» в рамках фестиваля «Эстафета доброты».</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Вход свободный</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="exhibition" data-cat-label="Выставки" data-age="12+" data-date="1–24 декабря 2026 г., 10:00–20:00" data-title="Многоликий Петербург. Народы города сквозь время" data-place="ул. Стрельнинская, д. 11, выставочный зал" data-full-desc="Выставка детского творчества к Году единства народов России в рамках Международного фестиваля «Эстафета доброты–2026». Вход свободный.">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_02.jpg" alt="Детский акварельный рисунок с набережной Санкт-Петербурга" width="940" height="470" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--exhibition" aria-hidden="true"></span>Выставка</span>
+                <span class="age-mark">12+</span>
+              </div>
+              <div class="event-card__time">1–24 декабря 2026 г., с 10:00</div>
+              <h3 class="event-card__title">Многоликий Петербург. Народы города сквозь время</h3>
+              <p class="event-card__desc">Выставка детского творчества к Году единства народов России в рамках фестиваля «Эстафета доброты».</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Вход свободный</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="lecture" data-cat-label="Лекции" data-age="12+" data-date="2 декабря 2026 г., 16:00–17:30" data-title="Роман Ф. М. Достоевского «Идиот»: в поисках положительно прекрасного человека" data-place="ул. Стрельнинская, д. 11, конференц-зал" data-full-desc="Лекция кандидата филологических наук Е. Н. Петуховой к 205-летию со дня рождения Ф. М. Достоевского. Вход свободный.">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_05.jpg" alt="Книга Ф. М. Достоевского «Идиот» на стеллаже в зале библиотеки" width="940" height="470" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--lecture" aria-hidden="true"></span>Лекция</span>
+                <span class="age-mark">12+</span>
+              </div>
+              <div class="event-card__time">2 декабря 2026 г., 16:00</div>
+              <h3 class="event-card__title">Роман Ф. М. Достоевского «Идиот»: в поисках положительно прекрасного человека</h3>
+              <p class="event-card__desc">Лекция канд. филол. наук Е. Н. Петуховой к 205-летию со дня рождения писателя.</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Вход свободный</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="concert" data-cat-label="Концерты" data-age="12+" data-date="2 декабря 2026 г., 17:00–18:30" data-title="Легенды итальянской эстрады" data-place="ул. Стрельнинская, д. 11, концертный зал" data-full-desc="Творческий вечер итальянского музыканта Карло Визинтини в рамках Международного фестиваля «Эстафета доброты–2026». Вход свободный.">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_06.jpg" alt="Портрет итальянского музыканта Карло Визинтини" width="940" height="470" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--concert" aria-hidden="true"></span>Концерт</span>
+                <span class="age-mark">12+</span>
+              </div>
+              <div class="event-card__time">2 декабря 2026 г., 17:00</div>
+              <h3 class="event-card__title">Легенды итальянской эстрады</h3>
+              <p class="event-card__desc">Творческий вечер итальянского музыканта Карло Визинтини в рамках фестиваля «Эстафета доброты».</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Вход свободный</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="event-card" data-event-card data-category="workshop" data-cat-label="Мастер-классы" data-age="6+" data-date="4 декабря 2026 г., 18:00–19:00" data-title="Сейчас — музыкальный спектакль и мастер-класс по жестовому языку" data-place="ул. Стрельнинская, д. 11, концертный зал" data-full-desc="Показ отрывков музыкального спектакля «Время» и мастер-класс по русскому жестовому языку от актёров Санкт-Петербургского театра глухих в рамках Международного фестиваля «Эстафета доброты–2026».">
+            <div class="event-card__media event-card__media--contain">
+              <img src="assets/img/gbs_09.jpg" alt="Графический символ русского жестового языка к показу спектакля Санкт-Петербургского театра глухих" width="940" height="470" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__meta">
+                <span class="cat-label"><span class="cat-dot cat-dot--workshop" aria-hidden="true"></span>Мастер-класс</span>
+                <span class="age-mark">6+</span>
+              </div>
+              <div class="event-card__time">4 декабря 2026 г., 18:00</div>
+              <h3 class="event-card__title">Сейчас: спектакль и мастер-класс по жестовому языку</h3>
+              <p class="event-card__desc">Отрывки музыкального спектакля «Время» от актёров Санкт-Петербургского театра глухих.</p>
+              <div class="event-card__footer">
+                <span style="color:var(--text-muted);font-size:0.86rem;">Вход свободный</span>
+                <button type="button" class="btn btn--secondary btn--sm" data-open-event>Подробнее</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Международный фестиваль -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="festival-strip">
+          <div class="festival-strip__img">
+            <img src="assets/img/gbs_11.jpg" alt="Логотип Международного фестиваля «Эстафета доброты» и партнёров: Комитет по культуре Санкт-Петербурга, ГСЦБС «Точки зрения»" width="530" height="370" loading="lazy">
+          </div>
+          <div>
+            <h2>Международный фестиваль «Эстафета доброты–2026»</h2>
+            <p>
+              С 1 по 7 декабря 2026 года библиотека «Точки зрения» принимает ключевые события фестиваля:
+              юбилейную выставку студии незрячих и слабовидящих художников «Вижу руками», творческие вечера, концерты, лекции и мастер-классы для посетителей всех возрастов.
+            </p>
+            <a href="events.html" class="btn btn--primary">Смотреть программу событий</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Новости библиотеки -->
+    <section class="section section--alt" aria-labelledby="news-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="news-heading">Новости библиотеки</h2>
+          <a href="events.html#news" class="section-header__more">Все новости →</a>
+        </div>
+
+        <div class="cards-grid cards-grid--four">
+          <article class="event-card">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_13.jpg" alt="Керамическая скульптура в художественной мастерской перед открытием выставки «Свет внутри»" width="530" height="370" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__time">24 ноября 2026 г.</div>
+              <h3 class="event-card__title">Открытие выставки незрячих художников «Свет внутри: картины за гранью видимого»</h3>
+              <p class="event-card__desc">Экспозиция посвящена 50-летию студии «Вижу руками» и откроется 1 декабря в выставочном зале на Стрельнинской, 11.</p>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__media event-card__media--contain">
+              <img src="assets/img/gbs_14.jpg" alt="Фирменная графика Международного фестиваля «Эстафета доброты–2026»" width="530" height="370" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__time">23 ноября 2026 г.</div>
+              <h3 class="event-card__title">События библиотеки в рамках фестиваля «Эстафета доброты–2026»</h3>
+              <p class="event-card__desc">Опубликована программа выставок, лекций и концертов, которые пройдут с 1 по 7 декабря.</p>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_15.jpg" alt="Сотрудники библиотеки и мастера с новыми тактильными книгами с альтернативной коммуникацией" width="530" height="370" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__time">6 ноября 2026 г.</div>
+              <h3 class="event-card__title">Фонды ГСЦБС пополнились уникальными книгами с альтернативной коммуникацией</h3>
+              <p class="event-card__desc">В детский отдел поступили тактильные и адаптированные издания от особенных мастеров.</p>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <div class="event-card__media">
+              <img src="assets/img/gbs_16.jpg" alt="Сувенирная культурная печать Библиотеки «Точки зрения» со шрифтом Брайля в историческом зале" width="530" height="370" loading="lazy">
+            </div>
+            <div class="event-card__body">
+              <div class="event-card__time">2 октября 2026 г.</div>
+              <h3 class="event-card__title">В библиотеке теперь можно поставить «культурную» печать</h3>
+              <p class="event-card__desc">Посетители могут получить памятный оттиск сувенирной печати «Точек зрения» со шрифтом Брайля.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Практический справочный блок -->
+    <section class="section" aria-labelledby="visit-heading">
+      <div class="container editorial-split">
+        <div>
+          <h2 id="visit-heading">Планируете визит в библиотеку?</h2>
+          <p class="prose">
+            Главное здание располагается в историческом доме 1881 года постройки на Петроградской стороне —
+            в 6 минутах пешком от станции метро «Чкаловская» и в 10 минутах от «Петроградской».
+          </p>
+          <dl class="def-list" style="margin-top:18px;">
+            <dt>Адрес</dt>
+            <dd>197198, Санкт-Петербург, ул. Стрельнинская, д. 11, лит. А</dd>
+            <dt>Отделы обслуживания</dt>
+            <dd class="tabular">Пн–Пт 11:00–20:00, Сб 11:00–19:00, Вс — выходной</dd>
+            <dt>Санитарный день</dt>
+            <dd>Последний четверг каждого месяца</dd>
+            <dt>Справки и запись</dt>
+            <dd class="tabular"><a href="tel:+78124173322" class="phone-link">(812) 417-33-22</a>, <a href="tel:+78124174398" class="phone-link">(812) 417-43-98</a></dd>
+            <dt>Помощь сопровождения</dt>
+            <dd class="tabular"><a href="tel:+78124175685" class="phone-link">(812) 417-56-85</a>, <a href="tel:+78124175211" class="phone-link">(812) 417-52-11</a></dd>
+          </dl>
+          <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;">
+            <a href="contacts.html" class="btn btn--primary">Карта, тифломаршруты и отделы</a>
+            <a href="about.html" class="btn btn--secondary">О библиотеке и истории</a>
+          </div>
+        </div>
+
+        <figure class="photo-card">
+          <img src="assets/img/space-braille-shelf.jpg" alt="Трёхмерные тактильные макеты архитектурных памятников Санкт-Петербурга и книги шрифтом Брайля на стеллажах библиотеки" width="2560" height="1920" loading="lazy">
+          <figcaption>Трёхмерные макеты архитектурных памятников Санкт-Петербурга и фонд рельефно-точечных изданий.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Нативное диалоговое окно события -->
+    <dialog class="event-dialog" id="event-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-head">
+        <h2 id="dialog-title">Событие</h2>
+        <button type="button" class="dialog-close" data-dialog-close aria-label="Закрыть окно">×</button>
+      </div>
+      <div class="dialog-body">
+        <div class="dialog-meta">
+          <div><strong>Дата и время:</strong><br><span id="dialog-date" class="tabular"></span></div>
+          <div><strong>Направление и возраст:</strong><br><span id="dialog-cat"></span> · <span id="dialog-age"></span></div>
+          <div style="grid-column: 1 / -1;"><strong>Место проведения:</strong><br><span id="dialog-place"></span></div>
+        </div>
+        <p id="dialog-desc"></p>
+        <div style="margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;">
+          <a href="contacts.html#map" class="btn btn--primary btn--sm">Как добраться</a>
+          <a href="events.html" class="btn btn--secondary btn--sm">Ко всей афише</a>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- Блок «Решаем вместе» -->
+  <aside class="civic-bar" aria-label="Платформа обратной связи Госуслуги">
+    <div class="container civic-bar__inner">
+      <div>
+        <div class="civic-bar__title">Решаем вместе · Платформа обратной связи</div>
+        <p class="civic-bar__text">Сложности с получением «Пушкинской карты» или приобретением билетов? Есть предложения, как улучшить работу учреждений культуры? Напишите обращение через портал Госуслуг.</p>
+      </div>
+      <a href="https://pos.gosuslugi.ru/form/?opaId=236569" target="_blank" rel="noopener" class="btn btn--accent">Написать обращение</a>
+    </div>
+  </aside>
+
+  <!-- Подвал -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-name">СПб ГБУК ГСЦБС «Точки зрения»</div>
+          <p class="footer-muted">
+            Санкт-Петербургское государственное бюджетное учреждение культуры «Государственная специальная центральная библиотека для слепых и слабовидящих».
+          </p>
+          <p class="footer-muted tabular" style="margin-top:10px;">
+            197198, Санкт-Петербург, ул. Стрельнинская, д. 11<br>
+            Тел.: <a href="tel:+78124175211">(812) 417-52-11</a> · <a href="mailto:office@gscbs.ru">office@gscbs.ru</a>
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Разделы сайта</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О библиотеке</a></li>
+            <li><a href="events.html">Афиша и новости</a></li>
+            <li><a href="readers.html">Читателям и услуги</a></li>
+            <li><a href="accessible.html">Доступная среда</a></li>
+            <li><a href="contacts.html">Контакты и реквизиты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Библиотека в сети</h3>
+          <ul class="footer-list">
+            <li><a href="https://vk.com/gbsspb" target="_blank" rel="noopener">ВКонтакте</a></li>
+            <li><a href="https://vkvideo.ru/@gbsspb" target="_blank" rel="noopener">ВК Видео</a></li>
+            <li><a href="https://max.ru/channel_gbsspb" target="_blank" rel="noopener">Канал в мессенджере MAX</a></li>
+          </ul>
+          <h3 style="margin-top:20px;">Информация</h3>
+          <ul class="footer-list">
+            <li><a href="https://www.gbs.spb.ru/ru/pages/o_nas/protivodeistvie_korruptsii/" target="_blank" rel="noopener">Противодействие коррупции</a></li>
+            <li><a href="https://www.gov.spb.ru/gov/protivodejstvie-korrupcii/obratnaya-svyaz-dlya-soobshenij-o-faktah-korrupcii/" target="_blank" rel="noopener">Сообщить о фактах коррупции</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Партнёры</h3>
+          <ul class="footer-list">
+            <li><a href="https://arbicon.ru/" target="_blank" rel="noopener">Арбикон</a></li>
+            <li><a href="https://spblib.ru/" target="_blank" rel="noopener">КСОБ Санкт-Петербурга</a></li>
+            <li><a href="https://www.nilc.ru/" target="_blank" rel="noopener">Центр ЛИБНЕТ</a></li>
+            <li><a href="https://www.culture.ru/" target="_blank" rel="noopener">Культура.РФ</a></li>
+            <li><a href="https://spbcult.ru/" target="_blank" rel="noopener">Культура Петербурга</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© СПб ГБУК ГСЦБС, 2012–2026 гг.</span>
+        <span>Официальные каналы связи: ВКонтакте, ВК Видео, MAX · <a href="contacts.html#requisites">Реквизиты организации</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
