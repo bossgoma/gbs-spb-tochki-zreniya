@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>О библиотеке — СПб ГБУК ГСЦБС «Точки зрения»</title>
+  <meta name="description" content="Миссия, история с 1927 года, архитектурный памятник на ул. Стрельнинской, 11, издательский отдел и партнёры Санкт-Петербургской государственной специальной центральной библиотеки для слепых и слабовидящих.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+  <script>
+    (function(){try{var s=JSON.parse(localStorage.getItem('gscbs_a11y_v1')||'null');if(s&&s.on){var r=document.documentElement;r.setAttribute('data-a11y','on');r.setAttribute('data-a11y-size',s.size||'md');r.setAttribute('data-a11y-scheme',s.scheme||'bw');r.setAttribute('data-a11y-img',s.img||'on');r.setAttribute('data-a11y-spacing',s.spacing||'normal');r.setAttribute('data-a11y-font',s.font||'sans');}}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержанию</a>
+
+  <div class="a11y-toolbar" role="region" aria-label="Настройки версии для слабовидящих">
+    <div class="container a11y-toolbar__inner">
+      <div class="a11y-group" role="group" aria-label="Размер шрифта">
+        <span class="a11y-group__label">Шрифт:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="size" data-a11y-set="md" aria-pressed="true">А</button>
+        <button type="button" class="a11y-btn" data-a11y-key="size" data-a11y-set="lg" aria-pressed="false">А+</button>
+        <button type="button" class="a11y-btn" data-a11y-key="size" data-a11y-set="xl" aria-pressed="false">А++</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Цветовая схема">
+        <span class="a11y-group__label">Цвет:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="bw" aria-pressed="true">Ч/Б</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="wb" aria-pressed="false">Б/Ч</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="blue" aria-pressed="false">Голубая</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="beige" aria-pressed="false">Бежевая</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="green" aria-pressed="false">Зелёная</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Изображения">
+        <span class="a11y-group__label">Изображения:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="img" data-a11y-set="on" aria-pressed="true">Вкл</button>
+        <button type="button" class="a11y-btn" data-a11y-key="img" data-a11y-set="gray" aria-pressed="false">Ч/Б</button>
+        <button type="button" class="a11y-btn" data-a11y-key="img" data-a11y-set="off" aria-pressed="false">Выкл</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Интервал">
+        <span class="a11y-group__label">Интервал:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="spacing" data-a11y-set="normal" aria-pressed="true">1×</button>
+        <button type="button" class="a11y-btn" data-a11y-key="spacing" data-a11y-set="wide" aria-pressed="false">1.5×</button>
+        <button type="button" class="a11y-btn" data-a11y-key="spacing" data-a11y-set="xwide" aria-pressed="false">2×</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Гарнитура">
+        <span class="a11y-group__label">Гарнитура:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="font" data-a11y-set="sans" aria-pressed="true">Без засечек</button>
+        <button type="button" class="a11y-btn" data-a11y-key="font" data-a11y-set="serif" aria-pressed="false">С засечками</button>
+      </div>
+      <button type="button" class="a11y-btn a11y-btn--reset" data-a11y-reset>Обычная версия сайта</button>
+    </div>
+  </div>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__info">
+        <span class="topbar__item">Санкт-Петербург, ул. Стрельнинская, д. 11</span>
+        <span class="topbar__item tabular" id="today-hours">Пн–Пт 11:00–20:00, Сб 11:00–19:00</span>
+        <span class="topbar__item tabular"><a href="tel:+78124175211" class="topbar__link">(812) 417-52-11</a></span>
+      </div>
+      <div class="topbar__actions">
+        <button type="button" class="a11y-toggle" data-a11y-toggle aria-pressed="false">
+          <svg width="18" height="14" viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M1.5 8C4.2 3.2 7.8 1.5 12 1.5s7.8 1.7 10.5 6.5c-2.7 4.8-6.3 6.5-10.5 6.5S4.2 12.8 1.5 8Z"/>
+            <circle cx="12" cy="8" r="3.2"/>
+          </svg>
+          <span data-a11y-toggle-label>Версия для слабовидящих</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="Точки зрения — ГСЦБС, на главную">
+        <img src="assets/img/logo-compact.png" alt="Точки зрения — ГСЦБС" width="1244" height="451" class="brand__logo">
+        <span class="brand__caption"><strong>Государственная библиотека</strong>для слепых и слабовидящих</span>
+        <span class="brand__text-fallback">Точки зрения · ГСЦБС</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html" class="main-nav__link">Главная</a>
+        <a href="about.html" class="main-nav__link" aria-current="page">О библиотеке</a>
+        <a href="events.html" class="main-nav__link">Афиша и новости</a>
+        <a href="readers.html" class="main-nav__link">Читателям</a>
+        <a href="accessible.html" class="main-nav__link">Доступная среда</a>
+        <a href="contacts.html" class="main-nav__link">Контакты</a>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="20" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="1" y1="2" x2="19" y2="2"/><line x1="1" y1="8" x2="19" y2="8"/><line x1="1" y1="14" x2="19" y2="14"/>
+        </svg>
+        Меню
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="container">
+        <nav class="mobile-drawer__nav" aria-label="Мобильная навигация">
+          <a href="index.html">Главная</a>
+          <a href="about.html" aria-current="page">О библиотеке</a>
+          <a href="events.html">Афиша и новости</a>
+          <a href="readers.html">Читателям</a>
+          <a href="accessible.html">Доступная среда</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-head">
+      <div class="container">
+        <nav aria-label="Навигационная цепочка">
+          <ol class="breadcrumbs">
+            <li><a href="index.html">Главная</a></li>
+            <li aria-current="page">О библиотеке</li>
+          </ol>
+        </nav>
+        <h1>О библиотеке</h1>
+        <p class="page-head__lead">
+          Одна из крупнейших специальных библиотек России, методический и региональный центр для библиотек Северо-Запада. В 2027 году СПб ГБУК ГСЦБС исполняется 100 лет.
+        </p>
+      </div>
+    </section>
+
+    <!-- Миссия и ключевые показатели -->
+    <section class="section">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="prose">
+            <h2>Миссия библиотеки</h2>
+            <p>
+              Формирование и развитие открытой и доступной информационной, консультационной и интеллектуальной среды для людей с нарушениями зрения и иными ограниченными возможностями здоровья с целью вовлечения их в культурную, социальную и научную жизнь общества.
+            </p>
+            <p>
+              Сегодня Государственная специальная центральная библиотека для слепых и слабовидящих объединяет вековой опыт и современные технологии, открывая свободный доступ к знаниям и культурному наследию. Библиотека выступает методическим центром по обслуживанию людей с инвалидностью для публичных библиотек Санкт-Петербурга и Ленинградской области, а также консультирует музеи, театры и культурные площадки города.
+            </p>
+            <div class="notice-box">
+              <strong>К 100-летию библиотеки:</strong> основанная 7 января 1927 года, в 2027 году СПб ГБУК ГСЦБС отмечает свой вековой юбилей.
+            </div>
+          </div>
+
+          <figure class="photo-card">
+            <img src="assets/img/hall-concert.jpg" alt="Исторический концертный зал библиотеки «Точки зрения» с витражными дверями и хрустальной люстрой" width="864" height="1296" loading="lazy" style="max-height:420px;object-position:center 35%;">
+            <figcaption>Исторический концертный зал в главном здании библиотеки на ул. Стрельнинской, д. 11.</figcaption>
+          </figure>
+        </div>
+
+        <div class="facts-strip">
+          <div class="fact-box">
+            <div class="fact-box__num">1927</div>
+            <div class="fact-box__label">Год основания библиотеки (7 января 1927 г.)</div>
+          </div>
+          <div class="fact-box">
+            <div class="fact-box__num">600 000+</div>
+            <div class="fact-box__label">Единиц хранения в универсальном фонде</div>
+          </div>
+          <div class="fact-box">
+            <div class="fact-box__num">11 000+</div>
+            <div class="fact-box__label">Читателей обслуживается ежегодно</div>
+          </div>
+          <div class="fact-box">
+            <div class="fact-box__num">1881</div>
+            <div class="fact-box__label">Год постройки исторического здания на Стрельнинской, 11</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- История библиотеки и здания -->
+    <section class="section section--alt" id="history">
+      <div class="container editorial-split editorial-split--reverse">
+        <div class="prose">
+          <h2>История библиотеки и здания</h2>
+          <p>
+            Санкт-Петербургская государственная специальная центральная библиотека для слепых и слабовидящих является правопреемницей библиотек учреждений для слепых дореволюционного Петербурга. По постановлению Петроградского совета от 7 января 1927 года в доме 11 по Стрельнинской улице был открыт клуб для слепых, а при нём — библиотека.
+          </p>
+          <p>
+            Основу первого фонда составили издания из Российской национальной библиотеки, Библиотеки Академии наук и первичных организаций Всероссийского общества слепых — около 5 тысяч томов рельефно-точечного шрифта, включая первые в России книги, напечатанные шрифтом «унциал» (Валентина Гаюи и Александра Скребицкого) и шрифтом Брайля.
+          </p>
+          <p>
+            Главное здание располагается в исторической части Петроградской стороны, в охранной зоне застройки XIX века. Оно построено в 1881 году по проекту архитекторов А. Зографа и А. Аккермана для «Общества вспоможения бедным», где действовало отделение для малолетних незрячих воспитанников. Позднее в здании появилась домовая церковь, над убранством которой работали И. Е. Репин, В. М. Васнецов, М. П. Клодт и другие мастера.
+          </p>
+          <p>
+            Особая гордость библиотеки — редчайший книжный фонд по тифлологии, офтальмологии, социологии, реабилитологии и тифлопедагогике, а также материалы о жизни и деятельности незрячих людей.
+          </p>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:18px;">
+          <figure class="photo-card">
+            <img src="assets/img/building-1950.jpg" alt="Архивная фотография здания библиотеки на Стрельнинской улице, 1950 год" width="1788" height="1219" loading="lazy">
+            <figcaption>Здание библиотеки на ул. Стрельнинской, д. 11. Архивная фотография 1950 года.</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="assets/img/building-archive.jpg" alt="Историческая фотография здания начала XIX–XX века из архива библиотеки" width="2560" height="1912" loading="lazy">
+            <figcaption>Исторический облик здания (из архивных фондов СПб ГБУК ГСЦБС).</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Издательская деятельность -->
+    <section class="section" id="publishing">
+      <div class="container editorial-split">
+        <div class="prose">
+          <h2>Издательская деятельность</h2>
+          <p>
+            Издательский отдел создан в 1994 году и объединяет сектор брайлевской печати, сектор звукозаписи с тремя звукозаписывающими студиями и издательско-полиграфическую часть.
+          </p>
+          <p>
+            Отдел выпускает книги в специальных форматах по российским ГОСТам и международным стандартам, а также инициирует проекты по адаптации культурно-исторических пространств Петербурга для посетителей с нарушениями зрения:
+          </p>
+          <ul>
+            <li>«Говорящие книги» на различных носителях;</li>
+            <li>Издания рельефно-точечного шрифта (шрифт Брайля);</li>
+            <li>Крупношрифтовые издания и рельефно-графические пособия;</li>
+            <li>Тактильные книги и прототипированные художественные иллюстрации;</li>
+            <li>3D-модели и макеты архитектурных памятников Санкт-Петербурга;</li>
+            <li>Научно-методические материалы для специалистов.</li>
+          </ul>
+          <p class="tabular">
+            <strong>Контакты издательского отдела:</strong> <a href="tel:+78124175218" class="phone-link">(812) 417-52-18</a>, <a href="mailto:izdatotd@gscbs.ru">izdatotd@gscbs.ru</a>.
+          </p>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:18px;">
+          <figure class="photo-card">
+            <img src="assets/img/space-braille-shelf.jpg" alt="Трёхмерные тактильные макеты памятников архитектуры Санкт-Петербурга на полках издательского фонда" width="2560" height="1920" loading="lazy">
+            <figcaption>Трёхмерные тактильные макеты архитектурных памятников и книги шрифтом Брайля.</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="assets/img/gbs_15.jpg" alt="Сотрудники библиотеки демонстрируют новые тактильные книги для детей" width="530" height="370" loading="lazy">
+            <figcaption>Адаптированные и тактильные книги с альтернативной коммуникацией.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Руководство, документы и партнёры -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="cards-grid cards-grid--two">
+          <div class="info-panel">
+            <h3>Руководство и документы</h3>
+            <dl class="def-list" style="margin-top:12px;">
+              <dt>Директор</dt>
+              <dd>Устинова Ольга Юрьевна</dd>
+              <dt>Главный бухгалтер</dt>
+              <dd>Беленя Диана Викторовна</dd>
+              <dt>Учредитель</dt>
+              <dd>Комитет по культуре Санкт-Петербурга</dd>
+              <dt>Реквизиты</dt>
+              <dd><a href="contacts.html#requisites">Полные реквизиты СПб ГБУК ГСЦБС</a></dd>
+              <dt>Антикоррупция</dt>
+              <dd><a href="https://www.gbs.spb.ru/ru/pages/o_nas/protivodeistvie_korruptsii/" target="_blank" rel="noopener">Раздел «Противодействие коррупции»</a></dd>
+            </dl>
+          </div>
+
+          <div class="info-panel">
+            <h3>Партнёры библиотеки</h3>
+            <p style="color:var(--text-muted);font-size:0.94rem;">
+              Библиотека сотрудничает с коррекционными школами, дошкольными учреждениями, университетами, музеями и профессиональными библиотечными объединениями:
+            </p>
+            <ul>
+              <li><a href="https://arbicon.ru/" target="_blank" rel="noopener">АРБИКОН</a> — Ассоциация региональных библиотечных консорциумов</li>
+              <li><a href="https://spblib.ru/" target="_blank" rel="noopener">КСОБ Санкт-Петербурга</a> — Корпоративная сеть общедоступных библиотек</li>
+              <li><a href="https://www.nilc.ru/" target="_blank" rel="noopener">Центр ЛИБНЕТ</a> — Национальный информационно-библиотечный центр</li>
+              <li><a href="https://www.culture.ru/" target="_blank" rel="noopener">Культура.РФ</a> и <a href="https://spbcult.ru/" target="_blank" rel="noopener">Культура Петербурга</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="civic-bar" aria-label="Платформа обратной связи Госуслуги">
+    <div class="container civic-bar__inner">
+      <div>
+        <div class="civic-bar__title">Решаем вместе · Платформа обратной связи</div>
+        <p class="civic-bar__text">Есть предложения, как улучшить работу учреждений культуры? Напишите обращение через портал Госуслуг.</p>
+      </div>
+      <a href="https://pos.gosuslugi.ru/form/?opaId=236569" target="_blank" rel="noopener" class="btn btn--accent">Написать обращение</a>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-name">СПб ГБУК ГСЦБС «Точки зрения»</div>
+          <p class="footer-muted">
+            Санкт-Петербургское государственное бюджетное учреждение культуры «Государственная специальная центральная библиотека для слепых и слабовидящих».
+          </p>
+          <p class="footer-muted tabular" style="margin-top:10px;">
+            197198, Санкт-Петербург, ул. Стрельнинская, д. 11<br>
+            Тел.: <a href="tel:+78124175211">(812) 417-52-11</a> · <a href="mailto:office@gscbs.ru">office@gscbs.ru</a>
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Разделы сайта</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О библиотеке</a></li>
+            <li><a href="events.html">Афиша и новости</a></li>
+            <li><a href="readers.html">Читателям и услуги</a></li>
+            <li><a href="accessible.html">Доступная среда</a></li>
+            <li><a href="contacts.html">Контакты и реквизиты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Библиотека в сети</h3>
+          <ul class="footer-list">
+            <li><a href="https://vk.com/gbsspb" target="_blank" rel="noopener">ВКонтакте</a></li>
+            <li><a href="https://vkvideo.ru/@gbsspb" target="_blank" rel="noopener">ВК Видео</a></li>
+            <li><a href="https://max.ru/channel_gbsspb" target="_blank" rel="noopener">Канал в мессенджере MAX</a></li>
+          </ul>
+          <h3 style="margin-top:20px;">Информация</h3>
+          <ul class="footer-list">
+            <li><a href="https://www.gbs.spb.ru/ru/pages/o_nas/protivodeistvie_korruptsii/" target="_blank" rel="noopener">Противодействие коррупции</a></li>
+            <li><a href="https://www.gov.spb.ru/gov/protivodejstvie-korrupcii/obratnaya-svyaz-dlya-soobshenij-o-faktah-korrupcii/" target="_blank" rel="noopener">Сообщить о фактах коррупции</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Партнёры</h3>
+          <ul class="footer-list">
+            <li><a href="https://arbicon.ru/" target="_blank" rel="noopener">Арбикон</a></li>
+            <li><a href="https://spblib.ru/" target="_blank" rel="noopener">КСОБ Санкт-Петербурга</a></li>
+            <li><a href="https://www.nilc.ru/" target="_blank" rel="noopener">Центр ЛИБНЕТ</a></li>
+            <li><a href="https://www.culture.ru/" target="_blank" rel="noopener">Культура.РФ</a></li>
+            <li><a href="https://spbcult.ru/" target="_blank" rel="noopener">Культура Петербурга</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© СПб ГБУК ГСЦБС, 2012–2026 гг.</span>
+        <span>Официальные каналы связи: ВКонтакте, ВК Видео, MAX · <a href="contacts.html#requisites">Реквизиты организации</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
