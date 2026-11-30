@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gbs-spb-tochki-zreniya.netlify.app/sitemap.xml
