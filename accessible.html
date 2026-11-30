@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Доступная среда — СПб ГБУК ГСЦБС «Точки зрения»</title>
+  <meta name="description" content="Условия доступности здания и помещений библиотеки «Точки зрения» на ул. Стрельнинской, 11: система «Говорящий город», тактильная мнемосхема, пандусы, подъёмник, индукционная петля и пространство для детей с РАС.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+  <script>
+    (function(){try{var s=JSON.parse(localStorage.getItem('gscbs_a11y_v1')||'null');if(s&&s.on){var r=document.documentElement;r.setAttribute('data-a11y','on');r.setAttribute('data-a11y-size',s.size||'md');r.setAttribute('data-a11y-scheme',s.scheme||'bw');r.setAttribute('data-a11y-img',s.img||'on');r.setAttribute('data-a11y-spacing',s.spacing||'normal');r.setAttribute('data-a11y-font',s.font||'sans');}}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержанию</a>
+
+  <div class="a11y-toolbar" role="region" aria-label="Настройки версии для слабовидящих">
+    <div class="container a11y-toolbar__inner">
+      <div class="a11y-group" role="group" aria-label="Размер шрифта">
+        <span class="a11y-group__label">Шрифт:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="size" data-a11y-set="md" aria-pressed="true">А</button>
+        <button type="button" class="a11y-btn" data-a11y-key="size" data-a11y-set="lg" aria-pressed="false">А+</button>
+        <button type="button" class="a11y-btn" data-a11y-key="size" data-a11y-set="xl" aria-pressed="false">А++</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Цветовая схема">
+        <span class="a11y-group__label">Цвет:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="bw" aria-pressed="true">Ч/Б</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="wb" aria-pressed="false">Б/Ч</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="blue" aria-pressed="false">Голубая</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="beige" aria-pressed="false">Бежевая</button>
+        <button type="button" class="a11y-btn" data-a11y-key="scheme" data-a11y-set="green" aria-pressed="false">Зелёная</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Изображения">
+        <span class="a11y-group__label">Изображения:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="img" data-a11y-set="on" aria-pressed="true">Вкл</button>
+        <button type="button" class="a11y-btn" data-a11y-key="img" data-a11y-set="gray" aria-pressed="false">Ч/Б</button>
+        <button type="button" class="a11y-btn" data-a11y-key="img" data-a11y-set="off" aria-pressed="false">Выкл</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Интервал">
+        <span class="a11y-group__label">Интервал:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="spacing" data-a11y-set="normal" aria-pressed="true">1×</button>
+        <button type="button" class="a11y-btn" data-a11y-key="spacing" data-a11y-set="wide" aria-pressed="false">1.5×</button>
+        <button type="button" class="a11y-btn" data-a11y-key="spacing" data-a11y-set="xwide" aria-pressed="false">2×</button>
+      </div>
+      <div class="a11y-group" role="group" aria-label="Гарнитура">
+        <span class="a11y-group__label">Гарнитура:</span>
+        <button type="button" class="a11y-btn" data-a11y-key="font" data-a11y-set="sans" aria-pressed="true">Без засечек</button>
+        <button type="button" class="a11y-btn" data-a11y-key="font" data-a11y-set="serif" aria-pressed="false">С засечками</button>
+      </div>
+      <button type="button" class="a11y-btn a11y-btn--reset" data-a11y-reset>Обычная версия сайта</button>
+    </div>
+  </div>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__info">
+        <span class="topbar__item">Санкт-Петербург, ул. Стрельнинская, д. 11</span>
+        <span class="topbar__item tabular" id="today-hours">Пн–Пт 11:00–20:00, Сб 11:00–19:00</span>
+        <span class="topbar__item tabular"><a href="tel:+78124175211" class="topbar__link">(812) 417-52-11</a></span>
+      </div>
+      <div class="topbar__actions">
+        <button type="button" class="a11y-toggle" data-a11y-toggle aria-pressed="false">
+          <svg width="18" height="14" viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M1.5 8C4.2 3.2 7.8 1.5 12 1.5s7.8 1.7 10.5 6.5c-2.7 4.8-6.3 6.5-10.5 6.5S4.2 12.8 1.5 8Z"/>
+            <circle cx="12" cy="8" r="3.2"/>
+          </svg>
+          <span data-a11y-toggle-label>Версия для слабовидящих</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="Точки зрения — ГСЦБС, на главную">
+        <img src="assets/img/logo-compact.png" alt="Точки зрения — ГСЦБС" width="1244" height="451" class="brand__logo">
+        <span class="brand__caption"><strong>Государственная библиотека</strong>для слепых и слабовидящих</span>
+        <span class="brand__text-fallback">Точки зрения · ГСЦБС</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html" class="main-nav__link">Главная</a>
+        <a href="about.html" class="main-nav__link">О библиотеке</a>
+        <a href="events.html" class="main-nav__link">Афиша и новости</a>
+        <a href="readers.html" class="main-nav__link">Читателям</a>
+        <a href="accessible.html" class="main-nav__link" aria-current="page">Доступная среда</a>
+        <a href="contacts.html" class="main-nav__link">Контакты</a>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="20" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="1" y1="2" x2="19" y2="2"/><line x1="1" y1="8" x2="19" y2="8"/><line x1="1" y1="14" x2="19" y2="14"/>
+        </svg>
+        Меню
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="container">
+        <nav class="mobile-drawer__nav" aria-label="Мобильная навигация">
+          <a href="index.html">Главная</a>
+          <a href="about.html">О библиотеке</a>
+          <a href="events.html">Афиша и новости</a>
+          <a href="readers.html">Читателям</a>
+          <a href="accessible.html" aria-current="page">Доступная среда</a>
+          <a href="contacts.html">Контакты</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-head">
+      <div class="container">
+        <nav aria-label="Навигационная цепочка">
+          <ol class="breadcrumbs">
+            <li><a href="index.html">Главная</a></li>
+            <li aria-current="page">Доступная среда</li>
+          </ol>
+        </nav>
+        <h1>Доступная среда</h1>
+        <p class="page-head__lead">
+          Информация о порядке обеспечения доступа в здание библиотеки на ул. Стрельнинской, д. 11, лит. А, оборудовании для навигации, особенностях оказания услуг и помощи персонала.
+        </p>
+      </div>
+    </section>
+
+    <!-- Помощь и ответственный -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="info-panel info-panel--highlight">
+          <h2>Помощь при посещении библиотеки</h2>
+          <dl class="def-list">
+            <dt>Телефоны сопровождения</dt>
+            <dd class="tabular">
+              <a href="tel:+78124175685" class="phone-link">(812) 417-56-85</a>, <a href="tel:+78124175211" class="phone-link">(812) 417-52-11</a> — обращение о помощи сопровождения к месту предоставления услуги.
+            </dd>
+            <dt>Ответственный за доступность</dt>
+            <dd>Заикин Алексей Евгеньевич, главный инженер · тел.: <a href="tel:+78124175211" class="phone-link">(812) 417-52-11</a></dd>
+            <dt>Подъезд транспорта</dt>
+            <dd>Специализированная парковка у здания отсутствует; имеется возможность подъехать на расстояние 2–5 метров от входа.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Навигация для людей с нарушениями зрения -->
+    <section class="section section--alt">
+      <div class="container editorial-split">
+        <div class="prose">
+          <h2>Навигация для людей с нарушениями зрения</h2>
+          <ul>
+            <li><strong>Система «Говорящий город — Ориентир»:</strong> установлена снаружи здания и внутри помещений для звукового информирования и ориентирования посетителей с абонентским устройством.</li>
+            <li><strong>Тактильно-звуковая мнемосхема:</strong> расположена при входе с ул. Стрельнинской напротив поста охраны — позволяет узнать расположение всех отделов и залов.</li>
+            <li><strong>Тактильные таблички и направляющие:</strong> размещены на входных группах, стенах, лестницах, поручнях, в гардеробе, на книжных стеллажах и рабочих местах.</li>
+            <li><strong>Регулируемое освещение:</strong> предусмотрено изменение светового режима от яркого до приглушённого для комфортного пребывания читателей с разной светочувствительностью.</li>
+          </ul>
+          <div style="margin-top:16px;">
+            <a href="contacts.html#map" class="btn btn--secondary btn--sm">Скачать тифломаршруты от метро «Чкаловская» и «Петроградская»</a>
+          </div>
+        </div>
+
+        <figure class="photo-card">
+          <img src="assets/img/space-mnemoscheme.jpg" alt="Тактильно-звуковая мнемосхема с планом залов и шрифтом Брайля при входе в библиотеку" width="1429" height="1073" loading="lazy">
+          <figcaption>Тактильно-звуковая мнемосхема при входе в здание библиотеки (ул. Стрельнинская, д. 11).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Вход, пандусы, подъёмник и нарушения слуха -->
+    <section class="section">
+      <div class="container editorial-split editorial-split--reverse">
+        <div class="prose">
+          <h2>Для маломобильных посетителей и людей с нарушениями слуха</h2>
+          <ul>
+            <li><strong>Кнопка вызова помощи:</strong> установлена у всех входных дверей справа на расстоянии 50 см и на высоте 1,2 м от уровня тротуара (выступает над поверхностью стены).</li>
+            <li><strong>Пандусы:</strong> стационарный пандус установлен со стороны ул. Ораниенбаумской; далее на входе в помещения используется сдвижной пандус.</li>
+            <li><strong>Гусеничный подъёмник и коляска:</strong> для перемещения по лестницам имеется лестничный гусеничный подъёмник «Барс УГП-130» (для неэлектрических колясок) и кресло-коляска Ottobock.</li>
+            <li><strong>Санитарные комнаты:</strong> на территории библиотеки оборудованы санитарные комнаты, доступные для маломобильных групп населения.</li>
+            <li><strong>Индукционная петля:</strong> входная группа (пост охраны), кафедры отделов обслуживания, конференц-зал и выставочный зал оборудованы индукционными петлями для посетителей со слуховыми аппаратами.</li>
+          </ul>
+        </div>
+
+        <figure class="photo-card">
+          <img src="assets/img/space-ramp.jpg" alt="Пандус для маломобильных посетителей со стороны улицы Ораниенбаумской" width="2560" height="1920" loading="lazy">
+          <figcaption>Пандус для маломобильных групп населения со стороны ул. Ораниенбаумской.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Пространство для детей с РАС -->
+    <section class="section section--alt">
+      <div class="container">
+        <h2>Структурирование пространства для детей с РАС</h2>
+        <p class="prose" style="color:var(--text-muted);margin-bottom:22px;">
+          Для повышения самостоятельности юных читателей с расстройством аутистического спектра (РАС) и интеллектуальными нарушениями, снижения тревожности и предотвращения сенсорной перегрузки детский отдел и залы библиотеки функционально структурированы.
+        </p>
+
+        <div class="cards-grid">
+          <div class="info-panel">
+            <h3>Визуальная поддержка</h3>
+            <p style="font-size:0.93rem;color:var(--text-muted);">
+              Функциональные зоны (гардероб, зал детской литературы, кафедра книговыдачи, зона индивидуальной работы, игровая зона отдыха и туалет) и книжные стеллажи маркированы графическими символами Boardmaker Studio.
+            </p>
+          </div>
+          <div class="info-panel">
+            <h3>Уголки сенсорной разгрузки</h3>
+            <p style="font-size:0.93rem;color:var(--text-muted);">
+              Оборудованы тихие ниши и индивидуальные рабочие места, отделённые звукоизолирующими ширмами, а также зона отдыха с мягкими креслами-мешками и сухим бассейном.
+            </p>
+          </div>
+          <div class="info-panel">
+            <h3>Визуальные алгоритмы</h3>
+            <p style="font-size:0.93rem;color:var(--text-muted);">
+              Наглядные пошаговые схемы для режимных моментов (в гардеробе и санитарной комнате) помогают ребёнку ориентироваться самостоятельно.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="civic-bar" aria-label="Платформа обратной связи Госуслуги">
+    <div class="container civic-bar__inner">
+      <div>
+        <div class="civic-bar__title">Решаем вместе · Платформа обратной связи</div>
+        <p class="civic-bar__text">Есть замечания или предложения по доступности учреждений культуры Санкт-Петербурга? Напишите обращение через портал Госуслуг.</p>
+      </div>
+      <a href="https://pos.gosuslugi.ru/form/?opaId=236569" target="_blank" rel="noopener" class="btn btn--accent">Написать обращение</a>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand-name">СПб ГБУК ГСЦБС «Точки зрения»</div>
+          <p class="footer-muted">
+            Санкт-Петербургское государственное бюджетное учреждение культуры «Государственная специальная центральная библиотека для слепых и слабовидящих».
+          </p>
+          <p class="footer-muted tabular" style="margin-top:10px;">
+            197198, Санкт-Петербург, ул. Стрельнинская, д. 11<br>
+            Тел.: <a href="tel:+78124175211">(812) 417-52-11</a> · <a href="mailto:office@gscbs.ru">office@gscbs.ru</a>
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Разделы сайта</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="about.html">О библиотеке</a></li>
+            <li><a href="events.html">Афиша и новости</a></li>
+            <li><a href="readers.html">Читателям и услуги</a></li>
+            <li><a href="accessible.html">Доступная среда</a></li>
+            <li><a href="contacts.html">Контакты и реквизиты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Библиотека в сети</h3>
+          <ul class="footer-list">
+            <li><a href="https://vk.com/gbsspb" target="_blank" rel="noopener">ВКонтакте</a></li>
+            <li><a href="https://vkvideo.ru/@gbsspb" target="_blank" rel="noopener">ВК Видео</a></li>
+            <li><a href="https://max.ru/channel_gbsspb" target="_blank" rel="noopener">Канал в мессенджере MAX</a></li>
+          </ul>
+          <h3 style="margin-top:20px;">Информация</h3>
+          <ul class="footer-list">
+            <li><a href="https://www.gbs.spb.ru/ru/pages/o_nas/protivodeistvie_korruptsii/" target="_blank" rel="noopener">Противодействие коррупции</a></li>
+            <li><a href="https://www.gov.spb.ru/gov/protivodejstvie-korrupcii/obratnaya-svyaz-dlya-soobshenij-o-faktah-korrupcii/" target="_blank" rel="noopener">Сообщить о фактах коррупции</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Партнёры</h3>
+          <ul class="footer-list">
+            <li><a href="https://arbicon.ru/" target="_blank" rel="noopener">Арбикон</a></li>
+            <li><a href="https://spblib.ru/" target="_blank" rel="noopener">КСОБ Санкт-Петербурга</a></li>
+            <li><a href="https://www.nilc.ru/" target="_blank" rel="noopener">Центр ЛИБНЕТ</a></li>
+            <li><a href="https://www.culture.ru/" target="_blank" rel="noopener">Культура.РФ</a></li>
+            <li><a href="https://spbcult.ru/" target="_blank" rel="noopener">Культура Петербурга</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© СПб ГБУК ГСЦБС, 2012–2026 гг.</span>
+        <span>Официальные каналы связи: ВКонтакте, ВК Видео, MAX · <a href="contacts.html#requisites">Реквизиты организации</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
